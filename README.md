@@ -34,3 +34,7 @@ PoC 規劃中：機制已在本地 PoC 驗證，本 repo 為正式拆分骨架�
 ## PoC 程式碼
 
 `relay_sdk_client/`：client（執行端，allowlist、dry-run println `RELAY_DRY_RUN=1`）+ sdk facade + mock_api（測試用）。核心模組 vendored，見 [VENDORED.md](VENDORED.md)。測試：`python3 tests/test_smoke.py`。
+
+## Server 群組與容錯（SPEC §19）
+
+Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic；無證書/偽造/過期 server 拒絕），同時只連一台 active server；主 server 掛點以 presence/LWT 標記 + 低頻心跳連續失敗閾值偵測，經商城 epoch/lease fencing 宣告自動切換次順位並 rekey（新 ephemeral session key，舊 key 銷毀），未完成 txn 標記失敗不重打，狀態（seq/配額/KV）由 wrapped 上下文延續。實作見 `relay_sdk_client/server_group.py`（vendored 自 relay-sdk-core）；KV/JSON canonical 編碼、body base64，MD5 不用於傳輸。
