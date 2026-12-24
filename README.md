@@ -53,4 +53,10 @@ Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic
 | 2026-12-24 | v0.1.0-poc | SPEC §19 HiveMQ 真 broker 實測同步：MqttConn LWT、announce 切換 rekey、舊 epoch/無證書拒絕（core 實測 15/15） |
 | 2026-12-24 | v0.1.0-poc | README/docs 連結 PRODUCTION-PLAN 主副本（relay-market-api） |
 
+| 2026-12-24 | v0.2.0-SNAPSHOT | KMP 骨架（Phase 4）：`kmp/` 模組化單一職責、JVM/Android/iOS targets、CI 三 job；未本機編譯，CI 驗證 |
+
 完整紀錄見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
+
+## KMP SDK（Phase 4）
+
+`kmp/`：Kotlin Multiplatform + Ktor，client-api/client-runtime/sample 三模組。詳見 [docs/kmp.md](docs/kmp.md)。未本機編譯，CI 驗證。
