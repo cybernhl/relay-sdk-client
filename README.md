@@ -1,5 +1,9 @@
 # relay-sdk-client
 
+[![CI](https://github.com/cybernhl/relay-sdk-client/actions/workflows/ci.yml/badge.svg)](https://github.com/cybernhl/relay-sdk-client/actions/workflows/ci.yml)
+
+Version: `v0.1.0-poc`（PoC 階段，介面可能變更）
+
 Client SDK — execution-side integration: send requests through a matched session and receive processed responses.
 
 Client SDK：執行端整合，經媒合 session 送出請求、接收加工後回應
