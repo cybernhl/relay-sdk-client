@@ -7,7 +7,7 @@ include(":client-api")
 val coreSibling = file("../../relay-sdk-core/kmp")
 if (coreSibling.exists()) {
     includeBuild(coreSibling)
-    include(":client-runtime", ":sample")
+    include(":client-runtime", ":sample", ":spring-boot-starter", ":sample-spring-boot")
 } else if (System.getenv("RELAY_CORE_PUBLISHED") == "1") {
-    include(":client-runtime", ":sample")
+    include(":client-runtime", ":sample", ":spring-boot-starter", ":sample-spring-boot")
 }

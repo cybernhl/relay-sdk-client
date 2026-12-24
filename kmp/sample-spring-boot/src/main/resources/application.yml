@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: relay-demo-client
+
+relay:
+  client:
+    enabled: true
+    # Provide via environment; never commit a real app key.
+    app-key: ${RELAY_APP_KEY:demo}
+    service-id: demo-service
+    target-host-allowlist:
+      - example.com
+    max-payload-bytes: 262144
+    auto-start: true

@@ -3,6 +3,8 @@
 
 ## v0.2.0-SNAPSHOT（2026-12-24）
 
+- 2026-12-24：Spring Boot starter：`kmp/spring-boot-starter` autoconfigure + `relay.client.*` properties + RelayClient bean/lifecycle，WebFlux/servlet 範例與 sample-spring-boot demo app（盲寫，CI 驗證），文件 docs/spring-boot.md
+
 - 2026-12-24：client 自動執行 Ktor 跨平台：client-runtime `executor/` 模組（ClientKvHttpExecutor/AllowlistGate/HttpClientFactory expect-actual CIO+Darwin）、DefaultRelayClient.executeProcessed dedupe 一次執行、MockEngine 測試盲寫；公開介面不露傳輸字眼；未本機跑 gradle，CI 驗證
 
 - 2026-12-24：Git 工作規則 docs/git-workflow.md（動手前 fetch/pull --rebase 同步、不開分支、禁止 force push）
