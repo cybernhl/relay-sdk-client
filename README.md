@@ -39,6 +39,8 @@ PoC 已拆分進本 repo（`v0.1.0-poc`），機制經本地 PoC 與 smoke test 
 
 Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic；無證書/偽造/過期 server 拒絕），同時只連一台 active server；主 server 掛點以 presence/LWT 標記 + 低頻心跳連續失敗閾值偵測，經商城 epoch/lease fencing 宣告自動切換次順位並 rekey（新 ephemeral session key，舊 key 銷毀），未完成 txn 標記失敗不重打，狀態（seq/配額/KV）由 wrapped 上下文延續。實作見 `relay_sdk_client/server_group.py`（vendored 自 relay-sdk-core）；KV/JSON canonical 編碼、body base64，MD5 不用於傳輸。
 
+> PoC 轉正式規劃：[PRODUCTION-PLAN（relay-market-api 主副本）](https://github.com/cybernhl/relay-market-api/blob/main/docs/PRODUCTION-PLAN.md)，本 repo 不複製內容。
+
 ## History / 變更歷史
 
 | 日期 | 版本 | 變更 |
@@ -49,5 +51,6 @@ Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic
 | 2026-12-24 | v0.1.0-poc | SPEC §19：server 群列表、單一 active、主掛點切換次順位 rekey、epoch fencing（`db7ae9d`） |
 | 2026-12-24 | v0.1.0-poc | README History 章節 + docs/CHANGELOG.md；修正狀態敘述與文件索引 |
 | 2026-12-24 | v0.1.0-poc | SPEC §19 HiveMQ 真 broker 實測同步：MqttConn LWT、announce 切換 rekey、舊 epoch/無證書拒絕（core 實測 15/15） |
+| 2026-12-24 | v0.1.0-poc | README/docs 連結 PRODUCTION-PLAN 主副本（relay-market-api） |
 
 完整紀錄見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
