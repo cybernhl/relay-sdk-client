@@ -3,6 +3,8 @@
 
 ## v0.2.0-SNAPSHOT（2026-12-24）
 
+- 2026-12-24：client 自動執行 Ktor 跨平台：client-runtime `executor/` 模組（ClientKvHttpExecutor/AllowlistGate/HttpClientFactory expect-actual CIO+Darwin）、DefaultRelayClient.executeProcessed dedupe 一次執行、MockEngine 測試盲寫；公開介面不露傳輸字眼；未本機跑 gradle，CI 驗證
+
 - 2026-12-24：Git 工作規則 docs/git-workflow.md（動手前 fetch/pull --rebase 同步、不開分支、禁止 force push）
 
 - 2026-12-24：KMP 骨架（Phase 4）：`kmp/` 模組化單一職責、JVM/Android/iOS targets、expect/actual 平台層、單元測試範例、CI（JVM jar/Android AAR/iOS XCFramework）；未本機編譯（Gradle daemon 網路被擋，盲寫先行），由 CI 驗證
