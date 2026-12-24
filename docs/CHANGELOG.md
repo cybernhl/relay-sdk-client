@@ -3,6 +3,8 @@
 
 ## v0.2.0-SNAPSHOT（2026-12-24）
 
+- 2026-12-24：KMP 修正 + CI spring-starter job：android configure 修正；starter 編譯需 RELAY_CORE_REPO_TOKEN（read-only core）secret，未設警告跳過，替代 RELAY_CORE_PUBLISHED=1 maven 流程；不本機跑 gradle
+
 - 2026-12-24：Spring Boot starter：`kmp/spring-boot-starter` autoconfigure + `relay.client.*` properties + RelayClient bean/lifecycle，WebFlux/servlet 範例與 sample-spring-boot demo app（盲寫，CI 驗證），文件 docs/spring-boot.md
 
 - 2026-12-24：client 自動執行 Ktor 跨平台：client-runtime `executor/` 模組（ClientKvHttpExecutor/AllowlistGate/HttpClientFactory expect-actual CIO+Darwin）、DefaultRelayClient.executeProcessed dedupe 一次執行、MockEngine 測試盲寫；公開介面不露傳輸字眼；未本機跑 gradle，CI 驗證

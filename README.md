@@ -59,6 +59,8 @@ Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic
 
 | 2026-12-24 | v0.1.0-poc | Git 工作規則：fetch/pull 先行、不開分支（docs/git-workflow.md） |
 
+| 2026-12-24 | v0.2.0-SNAPSHOT | KMP 修正：android {} 改 extensions.configure<LibraryExtension>；CI 補 spring-starter job（sibling core composite build，需 RELAY_CORE_REPO_TOKEN secret，無 secret 警告跳過）；不本機跑 gradle，CI 驗證 |
+
 | 2026-12-24 | v0.2.0-SNAPSHOT | Ktor 跨平台自動執行：processed KV 重組 post target、response KV 化（盲寫，CI 驗證） |
 
 完整紀錄見 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
