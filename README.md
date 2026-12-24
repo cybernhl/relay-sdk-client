@@ -26,3 +26,7 @@ PoC 規劃中：機制已在本地 PoC 驗證，本 repo 為正式拆分骨架�
 ## 文件
 
 見 [docs/](docs/README.md)。
+
+## PoC 程式碼
+
+`relay_sdk_client/`：client（執行端，allowlist、dry-run println `RELAY_DRY_RUN=1`）+ sdk facade + mock_api（測試用）。核心模組 vendored，見 [VENDORED.md](VENDORED.md)。測試：`python3 tests/test_smoke.py`。
