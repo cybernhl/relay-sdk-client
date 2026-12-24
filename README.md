@@ -60,3 +60,4 @@ Client 持有 server 群列表（優先序、商城簽章證書、endpoint/topic
 ## KMP SDK（Phase 4）
 
 `kmp/`：Kotlin Multiplatform + Ktor，client-api/client-runtime/sample 三模組。詳見 [docs/kmp.md](docs/kmp.md)。未本機編譯，CI 驗證。
+- 2026-12-24 KMP CI blind fix: Android target gated by RELAY_ANDROID=1 (runner ANDROID_HOME no longer hijacks JVM/iOS jobs), Android/iOS jobs continue-on-error with SDK34 install, iOS job compiles Kotlin/Native instead of missing XCFramework task.
